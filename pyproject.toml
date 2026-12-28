@@ -1,0 +1,11 @@
+[project]
+name = "jev-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "laya>=0.3.5",
+    "python-dotenv>=1.2.3",
+    "typesafe-sdk>=0.7.1",
+]
