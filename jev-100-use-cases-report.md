@@ -1,6 +1,12 @@
 # 100 Commercial Use Cases for Jev (TypeSafe AI)
 *Research report — 22 September 2026*
 
+> **Unverified research notes.** This was written by an AI assistant (Claude) from public
+> web sources in September 2026 and has not been fact-checked. Specific figures — pricing,
+> latency, context limits, funding, model versions — may be wrong or out of date, and the
+> market sizing and revenue estimates are informed guesses, not analysis of real data.
+> Check anything here against TypeSafe's own documentation before relying on it.
+
 ---
 
 ## 1. What Jev is, and why it opens new markets
